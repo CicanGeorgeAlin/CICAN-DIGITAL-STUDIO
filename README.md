@@ -24,7 +24,9 @@ These are catalogue categories, not claims that products are already available. 
 - Four catalogue collection areas.
 - First product draft: a 12-page Small Business Clarity Kit workbook with A4 and US Letter print controls.
 - Dedicated product preview page linked from the Business Resources collection; production and release records documented under `quality/` and `commercial/`.
-- Commercial research completed for Payhip and Gumroad, with Irish/EU digital-content and VAT questions documented; no seller account or checkout is connected.
+- Commercial research completed for Payhip and Gumroad; Payhip setup runbook, draft listing copy and checkout test matrix documented under `commercial/`.
+- Product preview page now describes the actual generated PDF package; product remains unavailable for purchase.
+- No seller account, payment gateway or checkout is connected.
 - Studio introduction and quality principles.
 - Contact links.
 - A4 and US Letter PDFs and a one-page read-me PDF have been generated and structurally checked (12 pages each; A4 and Letter page dimensions verified). Physical printer tests and final proofing remain pending.
@@ -68,8 +70,8 @@ Enable GitHub Pages in repository Settings → Pages → Deploy from a branch �
 1. Foundation and brand website.
 2. Product specification and production workflow.
 3. Complete physical print tests, final proofing and licence review for the first workbook.
-4. Confirm seller identity, tax/VAT position, support contact and platform checkout consent requirements.
-5. Set up the selected storefront, payment, delivery and customer support, then test end-to-end.
+4. Owner confirms seller identity, tax/VAT position, support contact, platform terms and checkout consent requirements.
+5. Owner sets up the selected storefront and payment gateway; then test product upload, checkout, consent, receipt and delivery end-to-end.
 6. Improve search visibility and iterate using real customer feedback.
 
 ## Founder
