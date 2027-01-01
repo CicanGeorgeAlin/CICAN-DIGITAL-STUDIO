@@ -55,7 +55,7 @@ const manifest = {
     expected_page_count: "passed",
     approximate_page_width: "passed",
     physical_print_test: "not performed",
-    final proofreading: "still required",
+    "final proofreading": "still required",
     commercial_release_approved: false
   }
 };
