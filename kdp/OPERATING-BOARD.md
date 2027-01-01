@@ -21,7 +21,7 @@ Do not turn estimates, bestseller ranks, reviews or competitor claims into CICAN
 | Stage | Required evidence | Status |
 |---|---|---|
 | 1. Foundation | Brand, repository, channel, permissions and baseline defined | Complete (operating documents committed) |
-| 2. Market validation | Dated competitor sample, search phrases, review-gap analysis, print economics | In progress (competitor desk scan and illustrative print scenarios committed; Amazon review mining pending) |
+| 2. Market validation | Dated competitor sample, search phrases, review-gap analysis, print economics | In progress (competitor scan, print scenarios and buyer-persona assessment committed; live Amazon review mining pending) |
 | 3. Product selection | Scored concept with clear buyer and differentiator | Not started |
 | 4. Editorial / design production | Original manuscript/art, rights log, complete page plan | Not started |
 | 5. Production QA | Print-ready interior and cover, checks and proof review | Not started |
@@ -76,7 +76,7 @@ For every competitor, record:
 | Historical KDP sales | 1 | Owner report; details unverified |
 | New-title sales | 0 | No new title approved |
 | Live KDP titles audited | 0 | Private Bookshelf not inspected |
-| Candidate niches desk-researched | 3 | Preliminary comparison; buyer review evidence incomplete |
+| Candidate niches desk-researched | 3 | Preliminary comparison; live buyer review evidence incomplete |
 | New titles in production | 0 | None selected |
 | New titles published | 0 | None |
 | Verified royalties | Not available | KDP report not inspected |
@@ -95,4 +95,4 @@ For every competitor, record:
 
 ## Next milestone
 
-Complete a manual Amazon UK / Ireland search-result and buyer-review audit; then score the micro-heritage concept against at least two alternatives. Preliminary print-cost scenarios are documented in `research/2027-01-01-print-economics.md`.
+Complete a manual Amazon UK / Ireland search-result and buyer-review audit, test the primary buyer hypothesis with sample pages, and score the micro-heritage concept against at least two alternatives. Buyer analysis is documented in `research/2027-01-01-buyer-persona-validation.md`.
