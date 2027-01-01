@@ -1,0 +1,37 @@
+{
+  "project": "CICAN DIGITAL STUDIO",
+  "product": "The Small Business Clarity Kit",
+  "status": "pre-release QA manifest; not approved for public sale",
+  "verified_on": "2027-01-01",
+  "assets": [
+    {
+      "filename": "CICAN-Small-Business-Clarity-Kit-A4.pdf",
+      "size_bytes": 20579,
+      "pages": 12,
+      "page_size": "A4",
+      "sha256": "ae68f4611e3ec8d8ccdebbd35feb14518f373a38fd4631a222aef0e3dce1a3ec"
+    },
+    {
+      "filename": "CICAN-Small-Business-Clarity-Kit-US-Letter.pdf",
+      "size_bytes": 20489,
+      "pages": 12,
+      "page_size": "US Letter",
+      "sha256": "7d56096744141ca1596c29f5a20020bf60054040fd831348e767d7b53dff387d"
+    },
+    {
+      "filename": "CICAN-Small-Business-Clarity-Kit-Read-Me.pdf",
+      "size_bytes": 28444,
+      "pages": 1,
+      "page_size": "A4",
+      "sha256": "edc58cfabf3b587976823eab443f6190dc05dd1b103d045d60d768e365a6cb24"
+    }
+  ],
+  "qa": {
+    "pdf_metadata_read": true,
+    "text_extraction_succeeded": true,
+    "workbook_contact_sheets_reviewed": true,
+    "zip_archive_integrity_test": true,
+    "physical_print_test": false,
+    "commercial_release_approved": false
+  }
+}
