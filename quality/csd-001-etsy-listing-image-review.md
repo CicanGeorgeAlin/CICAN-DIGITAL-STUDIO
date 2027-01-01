@@ -25,12 +25,12 @@ Each image is 2000 × 1500 pixels, RGB, JPG. A contact sheet is included in the 
 - Image 05 presents the 11 interior worksheet sections; the cover plus 11 interior sections make 12 pages.
 - Image 06 distinguishes A4 and US Letter editions.
 - Image 07 states that the workbook is not a fillable form and is an educational/organisational resource, not legal, tax, accounting or financial advice.
-- Contact-sheet review completed; all seven images were inspected individually at full size. The first review found that image 04 showed the value/evidence and competitor pages instead of the offer-builder page promised by the brief. Image 04 was rebuilt using the actual offer-builder page 05 and value/evidence page 06, then visually rechecked.
-- No obvious clipping, spelling issue or false functionality claim was found in the corrected image set.
+- Contact-sheet review completed. All seven images were inspected individually at full size after image 04 was rebuilt using the actual offer-builder page 05 and value/evidence page 06.
+- Full-size review: image 02 clearly distinguishes the two workbook editions and customer guide; images 03 and 04 show the intended worksheet pages; image 05 accurately lists the 11 interior sections; image 06 correctly labels A4 (210 × 297 mm) and US Letter (8.5 × 11 in); image 07 accurately explains the download/print steps and the product's educational scope.
+- No obvious clipping, spelling issue, page mismatch or false functionality claim was found in the corrected image set. Small worksheet/disclaimer text is not intended to be read from thumbnails; corresponding facts must remain in listing copy.
 
 ## Remaining checks and blockers
 
-- Inspect images 03–06 individually at full size before upload.
 - Check all seven images at Etsy thumbnail scale, especially safe crop and readability.
 - Conduct physical A4 and US Letter print tests of the PDFs.
 - Complete final workbook proofreading and approve the customer licence wording.
@@ -58,6 +58,10 @@ Decision:
 - Keep images 02, 05 and 07 as supporting information images; buyers should be able to inspect them at full size.
 - Do not rely on any small text in a thumbnail as the only disclosure of file format, editability or professional-advice limitations. Keep those facts in the listing description as well.
 - No further layout edits were made in this thumbnail-review pass.
+
+## Full-size review closeout
+
+Completed on 1 January 2027: all seven images reviewed individually at full size. Image 04 correction confirmed. No additional image edits required in this pass. Image drafts remain unapproved for publication pending product-level release gates below.
 
 ## Remaining checks
 - Physical A4 and US Letter print tests.
