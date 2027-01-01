@@ -25,8 +25,8 @@ Each image is 2000 × 1500 pixels, RGB, JPG. A contact sheet is included in the 
 - Image 05 presents the 11 interior worksheet sections; the cover plus 11 interior sections make 12 pages.
 - Image 06 distinguishes A4 and US Letter editions.
 - Image 07 states that the workbook is not a fillable form and is an educational/organisational resource, not legal, tax, accounting or financial advice.
-- Contact-sheet review completed; the lead image, included-files image and download/scope image were additionally inspected at full size.
-- No obvious clipping, spelling issue or false functionality claim was found in the reviewed images.
+- Contact-sheet review completed; all seven images were inspected individually at full size. The first review found that image 04 showed the value/evidence and competitor pages instead of the offer-builder page promised by the brief. Image 04 was rebuilt using the actual offer-builder page 05 and value/evidence page 06, then visually rechecked.
+- No obvious clipping, spelling issue or false functionality claim was found in the corrected image set.
 
 ## Remaining checks and blockers
 
