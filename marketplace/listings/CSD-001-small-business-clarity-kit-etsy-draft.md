@@ -8,7 +8,7 @@
 
 ## Working title
 
-Small Business Clarity Workbook, 12 Page Startup Planning PDF, A4 and US Letter Printable, Business Idea and Customer Worksheet
+Small Business Clarity Workbook, 12-Page Startup Planning PDF, A4 and US Letter
 
 ## Price hypothesis
 
