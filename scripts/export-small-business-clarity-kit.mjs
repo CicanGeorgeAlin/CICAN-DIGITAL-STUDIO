@@ -44,8 +44,8 @@ for (const edition of ["A4", "US-Letter"]) {
   });
 }
 const readmeHtml = `<!doctype html><html><head><meta charset="utf-8"><style>
-@page{size:A4;margin:18mm}body{font-family:Arial,sans-serif;color:#17201d;line-height:1.55;font-size:11pt}
-h1{font-size:25pt;line-height:1.1;margin:0 0 8mm}h2{font-size:14pt;margin:7mm 0 2mm}
+@page{size:A4;margin:12mm}body{font-family:Arial,sans-serif;color:#17201d;line-height:1.3;font-size:9.5pt}
+h1{font-size:25pt;line-height:1.1;margin:0 0 5mm}h2{font-size:14pt;margin:4mm 0 1.5mm}
 .brand{font-size:9pt;letter-spacing:2px;font-weight:bold;margin-bottom:12mm}
 .note{background:#f3f5ef;padding:5mm;border-left:3px solid #d8f36a}
 small{color:#64716a}
