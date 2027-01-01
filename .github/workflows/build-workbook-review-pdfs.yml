@@ -1,0 +1,38 @@
+name: Build workbook review PDFs
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "products/small-business-clarity-kit/index.html"
+      - "scripts/export-small-business-clarity-kit.mjs"
+      - ".github/workflows/build-workbook-review-pdfs.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Chromium
+        run: |
+          npm init -y
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Export and verify both editions
+        run: node scripts/export-small-business-clarity-kit.mjs
+      - name: Upload review package
+        uses: actions/upload-artifact@v4
+        with:
+          name: cican-small-business-clarity-kit-review
+          path: |
+            build/review/*.pdf
+            build/review/manifest.json
+            build/review/*.zip
+          if-no-files-found: error
+          retention-days: 14
