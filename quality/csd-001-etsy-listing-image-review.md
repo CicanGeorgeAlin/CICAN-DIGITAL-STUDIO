@@ -22,7 +22,7 @@ Each image is 2000 × 1500 pixels, RGB, JPG. A contact sheet is included in the 
 
 - The image set was generated using actual rendered pages from the verified review PDFs.
 - Image 02 accurately shows two 12-page workbook editions and the one-page customer guide.
-- Image 05 presents the 11 interior worksheet sections; the cover plus 11 interior sections make 12 pages.
+- Image 05 presents the 11 interior content pages: the Start Here page plus 10 numbered worksheet sections. Together with the cover, these make 12 pages.
 - Image 06 distinguishes A4 and US Letter editions.
 - Image 07 states that the workbook is not a fillable form and is an educational/organisational resource, not legal, tax, accounting or financial advice.
 - Contact-sheet review completed. All seven images were inspected individually at full size after image 04 was rebuilt using the actual offer-builder page 05 and value/evidence page 06.
@@ -33,6 +33,7 @@ Each image is 2000 × 1500 pixels, RGB, JPG. A contact sheet is included in the 
 
 - Check all seven images at Etsy thumbnail scale, especially safe crop and readability.
 - Conduct physical A4 and US Letter print tests of the PDFs.
+- Complete final human proofreading of workbook copy and approve customer licence wording.
 - Complete final workbook proofreading and approve the customer licence wording.
 - Confirm seller onboarding, tax and payout details privately in Etsy.
 - Obtain owner approval before listing publication.
@@ -65,6 +66,11 @@ Completed on 1 January 2027: all seven images reviewed individually at full size
 
 ## Remaining checks
 - Physical A4 and US Letter print tests.
+- Final human proofreading and licence review.
 - Final workbook proofreading and licence review.
 - Full listing metadata and Etsy seller onboarding checks.
 - Owner approval before publication.
+
+## Workbook text extraction check
+
+On 1 January 2027, text was extracted from both generated workbook PDFs for a cross-edition consistency and obvious-text-issue check. Both files report 12 pages. The extracted content matches, with expected line-wrap/spacing differences caused by page size. The page sequence runs from the cover through Start Here and ten numbered worksheet sections. The copy consistently frames the workbook as an educational planning resource, asks users to distinguish assumptions from evidence, and warns that costs, taxes and platform fees vary. This automated text pass is not a substitute for final human proofreading or a physical print test.
