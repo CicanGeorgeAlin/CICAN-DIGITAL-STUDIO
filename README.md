@@ -2,11 +2,15 @@
 
 **Create once. Sell worldwide.**
 
-An independent digital-products venture founded by **CICAN GEORGE ALIN**.
+An independent publishing and creative-products venture founded by **CICAN GEORGE ALIN**. **Amazon Kindle Direct Publishing (KDP) is the primary commercial publishing channel.**
 
 ## Purpose
 
 CICAN DIGITAL STUDIO develops original digital products that are useful, clearly presented and quality-checked before release.
+
+## Primary commercial channel — Amazon KDP
+
+CICAN DIGITAL STUDIO is being developed as an Amazon-first publishing brand. Product research, original book creation, print production, metadata, pricing, launch and royalty analysis are governed by [`kdp/KDP-BUSINESS-STRATEGY.md`](kdp/KDP-BUSINESS-STRATEGY.md). Existing KDP seller account and sales history must be audited before setting income targets or changing live listings.
 
 ## Initial catalogue structure
 
@@ -65,14 +69,16 @@ Enable GitHub Pages in repository Settings → Pages → Deploy from a branch �
 - Do not invent reviews, testimonials, results, scarcity or performance guarantees.
 - Confirm platform fees, tax, consumer-rights and digital-download requirements before accepting payments.
 
-## Roadmap
+## KDP roadmap
 
-1. Foundation and brand website.
-2. Product specification and production workflow.
-3. Complete physical print tests, final proofing and licence review for the first workbook.
-4. Owner confirms seller identity, tax/VAT position, support contact, platform terms and checkout consent requirements.
-5. Owner sets up the selected storefront and payment gateway; then test product upload, checkout, consent, receipt and delivery end-to-end.
-6. Improve search visibility and iterate using real customer feedback.
+1. Audit the existing KDP Bookshelf, public listings and aggregate royalty/sales history.
+2. Research Amazon UK and US niches, competitors, buyer review gaps and print economics.
+3. Select one evidence-backed, differentiated first title.
+4. Produce original content and artwork with rights/provenance records.
+5. Complete editorial, technical and physical proof checks.
+6. Prepare KDP metadata, categories, keywords, pricing and Author Central consistency.
+7. Obtain owner approval before any publication, account change, proof purchase or advertising spend.
+8. Measure actual royalties and customer response, then build the next title.
 
 ## Founder
 
