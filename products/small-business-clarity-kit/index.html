@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A practical 12-page workbook for clarifying a small business idea, customer, offer and next steps.">
+<title>The Small Business Clarity Kit | CICAN DIGITAL STUDIO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17201d;--muted:#64716a;--line:#cbd2cc;--paper:#fff;--lime:#d8f36a;--soft:#f3f5ef;--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{background:#e8ebe5;color:var(--ink);font-family:var(--sans)}body{margin:0}
+.toolbar{position:sticky;top:0;z-index:5;display:flex;justify-content:center;align-items:center;gap:12px;padding:12px;background:#17201d;color:white;box-shadow:0 4px 18px #0002}
+.toolbar button{border:0;border-radius:999px;padding:10px 16px;font:600 13px var(--sans);cursor:pointer;background:var(--lime);color:var(--ink)}
+.toolbar span{font-size:12px;color:#d4ddd5}
+.workbook{padding:24px 0 48px}.page{position:relative;width:210mm;min-height:297mm;margin:0 auto 22px;padding:17mm 18mm 17mm;background:var(--paper);box-shadow:0 8px 30px #17201d18;display:flex;flex-direction:column;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}.eyebrow{font-size:9pt;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#66736b}.page-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:19px}.brand{font-size:9pt;font-weight:700;letter-spacing:.12em}.page-no{font-size:9pt;color:var(--muted)}h1,h2,h3,p{margin-top:0}h1{font:normal 37pt/1.05 var(--serif);letter-spacing:-.03em;margin:15mm 0 8mm}h2{font:normal 27pt/1.08 var(--serif);letter-spacing:-.02em;margin:4px 0 10px}h3{font-size:11pt;margin:0 0 7px}p{font-size:10pt;line-height:1.55;color:#455149}.lead{font-size:13pt;line-height:1.5;max-width:145mm}.tag{display:inline-block;background:var(--lime);padding:7px 11px;border-radius:4px;font-size:8pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.cover-mark{width:24mm;height:24mm;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:normal 22pt var(--serif);margin-bottom:13mm}.cover-foot{margin-top:auto;border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;font-size:8pt;color:var(--muted)}.rule{height:1px;background:var(--line);margin:13px 0}.prompt{font-size:9pt;font-weight:700;color:var(--ink);margin:12px 0 5px}.write{height:17mm;border-bottom:1px solid var(--line)}.write.tall{height:27mm}.write.xl{height:43mm}.write.short{height:10mm}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10mm}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm}.panel{background:var(--soft);padding:12px;border-radius:5px}.panel p{font-size:9pt;margin:0}.note{font-size:8pt;color:var(--muted)}.checkline{display:flex;gap:8px;align-items:flex-start;margin:8px 0;font-size:9pt}.box{width:13px;height:13px;border:1px solid #87938a;flex:none;margin-top:1px}.table{width:100%;border-collapse:collapse;font-size:8.5pt;margin-top:8px}.table th,.table td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}.table th{background:var(--soft);font-weight:700}.table td{height:18mm}.smallcaps{font-size:8pt;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--muted)}.footer{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:8pt;color:var(--muted);display:flex;justify-content:space-between}.callout{border-left:3px solid var(--lime);padding:9px 13px;background:#f8faef;margin:12px 0}.callout p{margin:0;font-size:9pt}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 9px;font-size:8pt;color:var(--muted);margin:3px 4px 3px 0}
+@page{size:A4;margin:0}
+@media print{html,body{background:white}.toolbar{display:none}.workbook{padding:0}.page{width:210mm;height:297mm;min-height:297mm;margin:0;box-shadow:none;padding:17mm 18mm 17mm;overflow:hidden}.page:last-child{page-break-after:auto}}
+body.letter .page{width:8.5in;min-height:11in}
+@media print{body.letter .page{width:8.5in;height:11in;min-height:11in}}
+@media screen and (max-width:850px){.workbook{padding:12px}.page{width:100%;min-height:0;aspect-ratio:210/297;padding:8% 8% 7%;margin-bottom:14px}h1{font-size:clamp(28px,7vw,50px);margin:8% 0 5%}h2{font-size:clamp(24px,5vw,36px)}p{font-size:clamp(9px,2.1vw,13px)}.write{height:5vw;min-height:13px}.write.tall{height:8vw}.write.xl{height:12vw}.toolbar{flex-wrap:wrap}.page-head{margin-bottom:4%}.cover-mark{margin-bottom:8%}}
+</style>
+</head>
+<body>
+<div class="toolbar" aria-label="Workbook print controls">
+<button onclick="setPaper('a4')">A4 edition</button><button onclick="setPaper('letter')">US Letter edition</button><button onclick="window.print()">Print / save as PDF</button>
+<span>Choose paper size, then print. Use “Save as PDF” in your print dialog.</span>
+</div>
+<main class="workbook">
+<section class="page">
+<div class="cover-mark">C</div><div class="eyebrow">CICAN DIGITAL STUDIO · PRACTICAL WORKBOOK</div>
+<h1>The Small Business<br>Clarity Kit</h1>
+<p class="lead">A calm, practical workspace to turn a business idea into a clearer customer, offer and set of next steps.</p>
+<div style="margin-top:13mm"><span class="tag">12-page workbook</span></div>
+<div class="cover-foot"><span>CREATE ONCE. SELL WORLDWIDE.</span><span>FOUNDATION EDITION · 01</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">02 / START HERE</span></div>
+<div class="eyebrow">A useful first pass, not a perfect plan</div><h2>Start with what you know.</h2>
+<p class="lead">You do not need every answer today. Use this workbook to make your current thinking visible, identify what is still uncertain and choose one sensible next action.</p>
+<div class="panel"><h3>How to use this kit</h3><div class="checkline"><span class="box"></span><span>Write in plain language. Short, honest answers are more useful than polished slogans.</span></div><div class="checkline"><span class="box"></span><span>Mark assumptions clearly. Do not treat a guess as customer evidence.</span></div><div class="checkline"><span class="box"></span><span>Complete the pages in order, or revisit the ones that need more thought.</span></div><div class="checkline"><span class="box"></span><span>Choose a small action you can actually complete and review what you learn.</span></div></div>
+<div class="prompt">Business / project name</div><div class="write"></div><div class="prompt">Date started</div><div class="write short"></div>
+<div class="callout"><p><strong>Keep in mind:</strong> this is an educational planning resource, not legal, tax, accounting, financial or other regulated professional advice. Verify important decisions with an appropriately qualified professional.</p></div>
+<div class="footer"><span>Use the space that helps you think.</span><span>02</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">03 / THE IDEA</span></div>
+<div class="eyebrow">01 · Define the starting point</div><h2>What is the idea?</h2>
+<p>Describe the product or service as it exists in your mind today. Be specific enough that another person could understand what you mean.</p>
+<div class="prompt">In one or two sentences, what do you want to offer?</div><div class="write xl"></div>
+<div class="prompt">What problem, task or desire might it address?</div><div class="write tall"></div>
+<div class="prompt">Why are you interested in working on this?</div><div class="write tall"></div>
+<div class="prompt">What is still unclear or unproven?</div><div class="write tall"></div>
+<div class="callout"><p><strong>Reality check:</strong> an interesting idea is a starting point. Demand, feasibility and willingness to pay still need to be explored.</p></div>
+<div class="footer"><span>Write the idea, not the pitch.</span><span>03</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">04 / CUSTOMER</span></div>
+<div class="eyebrow">02 · Understand a real person</div><h2>Who might need it?</h2>
+<p>Think about a reachable group of people with a shared situation. Avoid describing “everyone”. The more concrete the situation, the easier it is to ask useful questions.</p>
+<div class="prompt">Who is the first group you want to understand?</div><div class="write"></div>
+<div class="prompt">What situation are they in when this becomes relevant?</div><div class="write tall"></div>
+<div class="prompt">What are they trying to get done?</div><div class="write tall"></div>
+<div class="prompt">What do they currently use, try or avoid?</div><div class="write tall"></div>
+<div class="prompt">Where could you respectfully reach or speak with them?</div><div class="write tall"></div>
+<div class="footer"><span>Describe behaviour and context, not stereotypes.</span><span>04</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">05 / OFFER BUILDER</span></div>
+<div class="eyebrow">03 · Make the offer understandable</div><h2>What will they receive?</h2>
+<p>Describe the smallest useful version of your offer. Focus on the deliverable and the situation it is designed to help with.</p>
+<div class="prompt">Working name of the offer</div><div class="write short"></div>
+<div class="prompt">What exactly is included?</div><div class="write xl"></div>
+<div class="grid2"><div><div class="prompt">Format / delivery</div><div class="write tall"></div></div><div><div class="prompt">What is not included?</div><div class="write tall"></div></div></div>
+<div class="prompt">Complete this sentence: “This is for people who need to…”</div><div class="write tall"></div>
+<div class="prompt">What would make the first version genuinely useful?</div><div class="write tall"></div>
+<div class="footer"><span>Clear scope protects both maker and customer.</span><span>05</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">06 / VALUE & PROOF</span></div>
+<div class="eyebrow">04 · Separate evidence from belief</div><h2>What makes it useful?</h2>
+<p>List the practical value you believe the offer may provide, then identify what evidence would support that belief.</p>
+<table class="table"><thead><tr><th>Possible customer benefit</th><th>What would show this is true?</th></tr></thead><tbody><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr></tbody></table>
+<div class="prompt">What do you know from direct experience or reliable sources?</div><div class="write tall"></div>
+<div class="prompt">What are you currently assuming?</div><div class="write tall"></div>
+<div class="prompt">What is one low-cost way to test an assumption?</div><div class="write tall"></div>
+<div class="callout"><p><strong>Evidence ladder:</strong> a personal opinion is not the same as a customer interview; an interview is not the same as a purchase. Record what each signal actually tells you.</p></div>
+<div class="footer"><span>Never turn an assumption into a claim.</span><span>06</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">07 / COMPETITOR SCAN</span></div>
+<div class="eyebrow">05 · Learn from alternatives</div><h2>What else do people use?</h2>
+<p>Customers may solve the same problem with another product, a service, a workaround or by doing nothing. Look at alternatives fairly; do not copy their protected content or identity.</p>
+<table class="table"><thead><tr><th>Alternative / source</th><th>What seems useful?</th><th>What remains unmet?</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>
+<div class="prompt">What patterns appear across the alternatives?</div><div class="write tall"></div>
+<div class="prompt">What could your offer do differently, honestly and clearly?</div><div class="write tall"></div>
+<div class="prompt">What should you avoid claiming until you have evidence?</div><div class="write tall"></div>
+<div class="footer"><span>Study the market; create your own work.</span><span>07</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">08 / COST & PRICE NOTES</span></div>
+<div class="eyebrow">06 · Work with transparent assumptions</div><h2>What might it cost?</h2>
+<p>Use this page to list cost categories and questions. Enter your own verified figures; costs, taxes and platform fees vary by location, product and provider.</p>
+<table class="table"><thead><tr><th>Cost item</th><th>One-off estimate</th><th>Recurring estimate</th></tr></thead><tbody><tr><td>Materials / production</td><td></td><td></td></tr><tr><td>Platform / payment fees</td><td></td><td></td></tr><tr><td>Packaging / delivery</td><td></td><td></td></tr><tr><td>Marketing / promotion</td><td></td><td></td></tr><tr><td>Other</td><td></td><td></td></tr></tbody></table>
+<div class="prompt">What assumptions need checking with the provider or a qualified adviser?</div><div class="write tall"></div>
+<div class="prompt">What price range do you want to research, and why?</div><div class="write tall"></div>
+<div class="callout"><p>Do not treat this worksheet as a profit calculator or tax guide. Check current provider fees, local tax obligations and applicable consumer rules before selling.</p></div>
+<div class="footer"><span>Use current figures, not guesses dressed as facts.</span><span>08</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">09 / VISIBILITY PLAN</span></div>
+<div class="eyebrow">07 · Help the right people find it</div><h2>Where will people discover it?</h2>
+<p>Choose a small number of channels that match the audience and the offer. Start with a clear message and a way to learn whether it reaches the right people.</p>
+<table class="table"><thead><tr><th>Channel / place</th><th>Useful message or content</th><th>How will I learn?</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>
+<div class="prompt">What is the one-sentence explanation you want people to understand?</div><div class="write tall"></div>
+<div class="prompt">What proof, demonstration or sample could you show?</div><div class="write tall"></div>
+<div class="prompt">What is a respectful next step for an interested person?</div><div class="write tall"></div>
+<div class="footer"><span>Be useful before being promotional.</span><span>09</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">10 / FIRST 30 DAYS</span></div>
+<div class="eyebrow">08 · Turn thinking into manageable action</div><h2>Your first 30 days.</h2>
+<p>Plan a learning cycle, not a promise of results. Keep tasks small enough to complete alongside your existing responsibilities.</p>
+<table class="table"><thead><tr><th>When</th><th>Action</th><th>What I want to learn</th><th>Done</th></tr></thead><tbody><tr><td>Days 1–7</td><td></td><td></td><td>□</td></tr><tr><td>Days 8–14</td><td></td><td></td><td>□</td></tr><tr><td>Days 15–21</td><td></td><td></td><td>□</td></tr><tr><td>Days 22–30</td><td></td><td></td><td>□</td></tr></tbody></table>
+<div class="prompt">What could get in the way, and how might you adapt?</div><div class="write tall"></div>
+<div class="prompt">What will you deliberately not do during this first cycle?</div><div class="write tall"></div>
+<div class="footer"><span>Progress means learning and completing the next step.</span><span>10</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">11 / DECISION LOG</span></div>
+<div class="eyebrow">09 · Keep a record of why</div><h2>Decisions and open questions.</h2>
+<p>Record meaningful decisions so you can revisit them when new information appears. It is fine to change your mind when the evidence changes.</p>
+<table class="table"><thead><tr><th>Date</th><th>Decision / question</th><th>Reason or evidence</th><th>Review date</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
+<div class="prompt">The biggest unanswered question right now is…</div><div class="write tall"></div>
+<div class="prompt">The next person, source or test that could help answer it is…</div><div class="write tall"></div>
+<div class="footer"><span>Good decisions can be updated.</span><span>11</span></div>
+</section>
+<section class="page">
+<div class="page-head"><span class="brand">CICAN DIGITAL STUDIO</span><span class="page-no">12 / WEEKLY REVIEW</span></div>
+<div class="eyebrow">10 · Pause, review, adjust</div><h2>What did this week teach you?</h2>
+<p>Use this page at the end of a week or work session. Focus on what happened, what you learned and what you will do next.</p>
+<div class="prompt">What did I complete?</div><div class="write tall"></div>
+<div class="prompt">What did I learn from a person, test or reliable source?</div><div class="write tall"></div>
+<div class="prompt">What remains uncertain?</div><div class="write tall"></div>
+<div class="prompt">What will I change, continue or stop?</div><div class="write tall"></div>
+<div class="panel"><div class="smallcaps">One next action</div><div class="write tall"></div><div class="smallcaps" style="margin-top:10px">When will I review it?</div><div class="write short"></div></div>
+<div class="footer"><span>Created by CICAN DIGITAL STUDIO · Educational planning resource</span><span>12</span></div>
+</section>
+</main>
+<script>
+function setPaper(size){document.body.classList.toggle('letter',size==='letter');document.title='The Small Business Clarity Kit - '+(size==='letter'?'US Letter':'A4')+' Edition';}
+</script>
+</body></html>
