@@ -1,28 +1,26 @@
 # Stage 3 production record — Small Business Clarity Kit
 
 ## Implemented
-- 12-page HTML workbook with original prompts, worksheets, tables and writing areas.
+- 12-page HTML workbook source with original prompts, worksheets, tables and writing areas.
 - A4 print page definition and US Letter named-page print definition.
 - Responsive screen layout and browser print / Save as PDF control.
 - First-product preview link added to the Business Resources collection on the studio homepage.
 - Educational-use boundary and caution around legal, tax, accounting and financial decisions.
+- Generated separate A4 and US Letter PDF editions for review.
 
-## Static checks performed
-- PASS — twelve pages
-- PASS — twelve page labels
-- PASS — a4 page rule
-- PASS — letter page rule
-- PASS — print action
-- PASS — responsive css
-- PASS — disclaimer
-- PASS — root preview link
+## PDF export checks
+- A4 PDF: 12 pages; page size verified as 595.276 × 841.89 pt (A4).
+- US Letter PDF: 12 pages; page size verified as 612 × 792 pt (US Letter).
+- Text extraction completed for both PDFs; all 12 pages contain their expected page header.
+- All 24 pages rendered to review images and inspected in contact sheets.
+- No blank pages, obvious clipped content, or overflow visible in the reviewed page images.
+- Both editions retain the intended page order and writing areas.
 
-## Not yet verified
-- Actual PDF exports for A4 and US Letter.
-- Page-by-page PDF visual inspection for clipping, overflow, margins and handwriting space.
-- Print output in desktop and mobile browsers.
-- Final licence wording, customer support contact, platform fees, tax/VAT and consumer terms.
-- Product listing images, checkout and digital delivery.
+## Remaining quality checks
+- A real-world print test on physical A4 and US Letter paper has not been performed.
+- Mobile browser print output has not been tested on physical devices.
+- Final licence wording, customer support contact, platform fees, tax/VAT and consumer terms remain to be reviewed.
+- Product listing images, checkout and digital delivery are not implemented.
 
 ## Release gate
-Do not list or describe this as a finished commercial product until every applicable item in `quality/product-quality-checklist.md` is checked and the final files are inspected.
+The two PDF files are production review candidates, not yet approved for commercial release. Do not list or describe this as a finished commercial product until physical print checks, final proofreading, licence review and every applicable item in `quality/product-quality-checklist.md` are complete.
