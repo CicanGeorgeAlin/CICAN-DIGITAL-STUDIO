@@ -18,6 +18,17 @@
 - No blank pages, obvious clipped content, or overflow visible in the reviewed page images.
 - Both editions retain the intended page order and writing areas.
 
+## Stage 7 — asset integrity verification (1 January 2027)
+A fresh file-level verification was performed on the generated PDFs. The files opened successfully with PDF metadata and text extraction tools. SHA-256 checksums were calculated and recorded in `commercial/small-business-clarity-kit-asset-manifest.json`.
+
+| File | Bytes | Pages | Verified page size |
+|---|---:|---:|---|
+| CICAN-Small-Business-Clarity-Kit-A4.pdf | 20,579 | 12 | A4 |
+| CICAN-Small-Business-Clarity-Kit-US-Letter.pdf | 20,489 | 12 | US Letter |
+| CICAN-Small-Business-Clarity-Kit-Read-Me.pdf | 28,444 | 1 | A4 |
+
+A pre-release ZIP package containing the three PDFs and the JSON asset manifest was created and its archive CRC/integrity test passed. The package is a working handoff artifact, not a published product download.
+
 ## Remaining quality checks
 - A real-world print test on physical A4 and US Letter paper has not been performed.
 - Mobile browser print output has not been tested on physical devices.
