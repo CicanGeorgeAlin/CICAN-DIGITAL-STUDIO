@@ -74,3 +74,23 @@ Completed on 1 January 2027: all seven images reviewed individually at full size
 ## Workbook text extraction check
 
 On 1 January 2027, text was extracted from both generated workbook PDFs for a cross-edition consistency and obvious-text-issue check. Both files report 12 pages. The extracted content matches, with expected line-wrap/spacing differences caused by page size. The page sequence runs from the cover through Start Here and ten numbered worksheet sections. The copy consistently frames the workbook as an educational planning resource, asks users to distinguish assumptions from evidence, and warns that costs, taxes and platform fees vary. This automated text pass is not a substitute for final human proofreading or a physical print test.
+
+## Cross-edition copy and customer-guide review
+
+Completed on 1 January 2027 using text extracted from the newly generated A4 and US Letter PDFs and the one-page customer guide.
+
+- Both workbook editions contain the same 1,393 extracted words and the same page sequence. Differences in extraction are line wrapping only.
+- The workbook has a cover, a Start Here page and ten numbered worksheet sections. The stated 12-page total is consistent.
+- The content includes prompts for idea definition, customer understanding, offer scope, evidence, alternatives, cost questions, visibility, a 30-day learning cycle, decision logging and weekly review.
+- No obvious spelling error or contradictory product feature was identified in this automated/source-text pass.
+- The customer guide correctly identifies both paper editions, says the workbook is not a fillable form, and describes its educational scope.
+- The customer guide's licence paragraph explicitly remains draft wording. It is not approved legal text and must not be treated as final customer terms.
+- The source text says “a first 30-day learning cycle”; the PDF extraction rendered this as “30day” in one phrase, so the rendered guide should be checked visually before release. This may be a text-extraction artefact, not a confirmed visual typo.
+- This pass is not a substitute for a final human proofread, qualified legal review of the licence and consumer-facing terms, or physical print tests.
+
+## Release gate status
+
+Copy review: preliminary automated pass complete; final human sign-off outstanding.  
+Licence: draft only; not approved.  
+Physical printing: not tested.  
+Etsy publication: not approved.
