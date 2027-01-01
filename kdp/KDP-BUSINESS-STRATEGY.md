@@ -11,6 +11,12 @@ Make Amazon KDP the sole primary sales channel for this project. Keep the existi
 
 Keep the existing **CICAN Books** website/repository separate. Its present function is an interactive digital library/reader, not the KDP catalogue storefront or a publisher account. Do not merge or redesign it as part of this initiative. KDP book detail pages and the Amazon Author Central profile (once verified) are the principal sales destinations. The GitHub Pages studio site can later serve as a publisher/about page and catalogue index, but it is not required for Amazon to sell books.
 
+## Verified starting position
+
+The owner reports **one historical KDP sale**. Treat this as an early starting signal only, not evidence of a repeatable business, proven demand, or a reliable income stream. No sales or royalty baseline has been independently inspected yet.
+
+The private KDP Bookshelf, Author Central profile and royalty reports remain inaccessible to this project audit. The owner does not need to share credentials or sensitive account information. Public book links and redacted screenshots or aggregate report figures are sufficient for the next audit.
+
 ## What was audited
 
 ### CICAN DIGITAL STUDIO repository
@@ -25,7 +31,7 @@ Current default branch: main. Public repository. Current files include:
 - Commercial readiness research and draft licence.
 - Product catalogue rules and first-product brief.
 
-The repository README still describes a digital-products business, and its GitHub metadata showed Pages disabled at the audit date. It is not currently an Amazon KDP catalogue system. Its current Etsy documentation should be retained as history/archived research, but KDP must become the active strategy and roadmap.
+The repository README had historical Etsy and digital-download material. KDP is now the active strategy and roadmap. Historical research is not evidence that an Etsy shop or KDP product is currently live.
 
 ### CICAN Books repository
 
@@ -34,38 +40,32 @@ Website: https://cicangeorgealin.github.io/cican-books/
 
 This is a separate interactive digital-library project with reader UI, a public-domain book catalogue, full-text files and publishing/ingestion workflows. It is not a KDP seller dashboard or a catalogue of the user's KDP publications. Preserve it as a separate project. It may become a discovery/reader companion only where rights and product strategy justify it.
 
-### Existing KDP seller account
-
-The owner states that a KDP store already exists and has generated sales. The current audit has not accessed private KDP Bookshelf, Author Central or royalty reports, and has not verified the existing author name, live titles, formats, sales history, royalty history, territories or account tax/payment status. These must be checked privately by the owner; do not ask for passwords, tax IDs or bank details in chat.
-
 ## Market research — snapshot 1 January 2027
 
-### Amazon / publisher signals
+### Directional signals
 
-Amazon's own 2027 reading-trends article identifies a possible resurgence in offline, hands-on activities including colouring books, sticker books, crosswords and brainteasers. It also notes strong Kindle reading and independent KDP authors. This is a directional editorial forecast, not proof that any specific new CICAN title will sell.
+Amazon editorial coverage has highlighted offline, hands-on activities such as colouring, sticker books, crosswords and brainteasers. This is a directional editorial signal, not proof that any specific new CICAN title will sell.
 
-Amazon UK best-seller tracking on 1 January 2027 shows adult colouring books, especially cosy scenes, animals, flowers and accessible bold-line designs, occupying prominent positions. The tracked list includes major publishers and established brands, so a generic “cosy colouring book” would face formidable competition.
+Amazon UK bestseller tracking has shown adult colouring books, including cosy scenes, animals, flowers and bold-line designs. Established publishers and series are prominent, making a generic entry difficult.
 
-A third-party KDP niche tracker reports adult colouring books as a large category, with a median list price around US$9.99 and many self-published books. Such category-level metrics are snapshots and do not establish demand for a new title.
+Large-print word-search books show visible demand signals but also entrenched competition. Category-level sales estimates and bestseller positions are snapshots; they do not establish demand for a new title.
 
 ### Niche assessment
 
 | Candidate | Evidence observed | Competition / risk | CICAN fit | Decision |
 |---|---|---|---|---|
-| Generic adult cosy colouring book | Amazon UK top-selling list has multiple established cosy colouring series; Amazon editors predict continued interest in colouring and analogue activities. | Very high; style and character IP saturation; generic AI-art books risk poor differentiation. | Medium | Do not enter as a generic copycat. |
-| Generic large-print word search | Strong estimated sales for top books, but niche trackers label broad searches crowded; leading titles have thousands of ratings. | High; established publishers and deep review moats. | Medium | Do not enter broad head terms. Test a distinctive subject/theme only after validating demand and puzzle quality. |
-| Irish heritage / place-based colouring and activity books | Existing Dublin and Ireland colouring books demonstrate a real product category; published examples include detailed architecture, landmark histories and Ireland-wide scenes. | Existing incumbents; not an empty niche. Differentiation must be specific and genuinely original. | Very high because CICAN has heritage/photo archive projects and can use its own field photographs and research. | Strong candidate for a differentiated first creative title, subject to rights, image quality and fieldwork. |
+| Generic adult cosy colouring book | Visible Amazon UK category activity and broad interest in colouring. | Very high; established series and many similar books. | Medium | Do not enter as a generic copycat. |
+| Generic large-print word search | Visible demand signals, but broad searches are crowded. | High; established publishers and deep review moats. | Medium | Test only a distinctive theme after validation and puzzle QA. |
+| Irish heritage / place-based colouring and activity books | Existing Dublin and Ireland colouring books demonstrate an established product category. | Existing incumbents; not an empty niche. | Very high because CICAN has heritage/photo archive projects and can use its own field photographs and research. | Strong candidate for a differentiated first creative title, subject to rights, image quality and fieldwork. |
 | Small Business Clarity workbook | Existing CICAN product source and generated PDF candidates. | Workbook market crowded; current version only 12 pages and is not yet a substantial print book. | High, but current KDP value proposition needs expansion. | Retain as a later nonfiction title; do not rush to publish the 12-page file. |
-| Generic children's activity books | Broad demand but major publishers dominate many top search results. | Very high; safety, age suitability and educational claims require careful QA. | Medium | Defer. |
 
 ### Specific competitor observations
 
-- The History Press' *The Dublin Colouring Book* (2017) includes Dublin Castle, Trinity College Library, Kilmainham Gaol and the Guinness Factory.
-- *Colour Dublin* by Gregory and Audrey Bracken contains 40 architectural illustrations, each with a short historical and architectural note.
-- *The Ireland Colouring Book: Past and Present* is an established 96-page book with 30 illustrations.
-- *Irelandopedia Activity Book* combines colouring, spot-the-difference, knowledge activities and a pull-out map.
-- Commercial local-colouring businesses report substantial sales for city-specific colouring books, though their own promotional claims are not independently audited here.
-- Large-print word-search tracking suggests substantial demand, but also a crowded broad keyword. A narrowly themed Irish or local-history puzzle product might be more defensible than a generic one, but must be researched before production.
+- The History Press' *The Dublin Colouring Book* (2017) includes well-known Dublin landmarks.
+- *Colour Dublin* by Gregory and Audrey Bracken contains architectural illustrations with historical and architectural notes.
+- *The Ireland Colouring Book: Past and Present* is an established 96-page book.
+- *Irelandopedia Activity Book* combines colouring and knowledge activities.
+- Large-print word-search tracking suggests demand but also a crowded broad keyword. A narrowly themed Irish or local-history puzzle product might be more defensible than a generic one, but must be researched before production.
 
 ## Recommended product portfolio
 
@@ -84,7 +84,7 @@ This must not merely redraw a competitor's Dublin landmark list. The value is a 
 
 ### Priority 2 — focused Irish large-print puzzle/activity title
 
-Possible direction: Irish history, places, language, nature or nostalgic themes. Do not create a generic puzzle book. Every puzzle must be human-verified for a unique solution, spelling, grid correctness, answer key and readability. Use large type and a defined difficulty level. Validate exact buyer search phrases and competition before committing.
+Possible direction: Irish history, places, language, nature or nostalgic themes. Do not create a generic puzzle book. Every puzzle must be human-verified for a unique solution, spelling, grid correctness, answer key and readability. Validate exact buyer search phrases and competition before committing.
 
 ### Priority 3 — expanded Small Business Clarity Workbook
 
@@ -107,14 +107,12 @@ Do not infer unit sales from review counts alone. Third-party BSR sales estimate
 ## KDP economics and operating rules
 
 - KDP print books are print-on-demand; no inventory is required. Printing costs are deducted from royalties.
-- KDP paperback royalty is the applicable royalty percentage multiplied by list price, less printing cost. The 60% threshold differs by marketplace; KDP currently lists Amazon.ie 60% royalty for paperback list prices at or above €9.99 and 50% at or below €9.98. Verify in the live pricing screen and calculator.
-- Amazon.ie/EU regular-trim black-ink paperback printing currently has a fixed €2.05 print cost for 24–110 pages; from 110 pages the formula changes to fixed plus per-page cost. Large trim and colour costs differ. Check the calculator for each finished file.
+- KDP paperback royalty is the applicable royalty percentage multiplied by list price, less printing cost. Marketplace thresholds and print costs vary; verify each title in the live KDP calculator before pricing.
 - Never set price from competitor cover prices alone. Model net royalty by marketplace, print type, page count, trim and list price.
-- KDP allows up to seven keyword phrases and up to three relevant categories in current setup guidance. Metadata must accurately describe the actual book.
-- KDP currently requires disclosure of AI-generated text, images or translations at publication or republication. AI-assisted editing, proofreading or brainstorming does not require disclosure. All rights and quality remain the publisher's responsibility.
+- KDP metadata, keyword, category and AI-content requirements can change. Verify current official rules at draft submission; do not rely on old notes as permanent policy.
 - KDP distinguishes low-content books (e.g. repetitive notebooks/journals) from activity books such as colouring and puzzle books, which are generally not low-content. Classification depends on actual content.
-- KDP's current title creation/submission limits are up to two new titles per format per week. This is a ceiling, not a production target.
-- Order and inspect proof copies for print books before release whenever possible.
+- Title submission limits are ceilings, not production targets.
+- Use Print Previewer and order/inspect proof copies before release whenever practical and approved.
 
 ## Commercial and publishing principles
 
@@ -128,27 +126,28 @@ Do not infer unit sales from review counts alone. Third-party BSR sales estimate
 
 ## Revenue model and targets
 
-The business objective is to build a repeatable royalty portfolio, not promise a fixed income. Use these operating milestones:
+The business objective is to build a repeatable royalty portfolio, not promise a fixed income.
 
-- **Baseline:** retrieve 90-day and lifetime KDP units, ordered revenue, royalties, refunds/returns, marketplace, title and format for existing books.
-- **First target:** achieve the first 10 attributable sales of a new title and measure conversion, returns, reviews and actual royalties.
+- **Starting baseline:** one historical sale reported by the owner; date, title, format, marketplace and royalty not yet verified.
+- **Next measurement step:** inspect aggregate 90-day and lifetime KDP units, ordered revenue, royalties, refunds/returns, marketplace, title and format.
+- **First new-title target:** achieve the first 10 attributable sales of a new title and measure conversion, returns, reviews and actual royalties. This is a milestone, not a forecast.
 - **Portfolio target:** establish three differentiated titles with verified positive contribution after print costs and any advertising spend.
 - **Monthly operating target:** set only after actual baseline royalties and production capacity are known. Review actual royalty per unit, sales velocity, organic vs paid share, ad spend, contribution margin and repeat purchase/series behaviour.
-- Daily/weekly/monthly dashboards should distinguish gross list-price revenue, KDP royalties, ad costs, proof costs, tax and net business contribution. Do not equate Amazon retail sales with publisher royalties.
+- Dashboards must distinguish gross list-price revenue, KDP royalties, ad costs, proof costs, tax and net business contribution. Do not equate Amazon retail sales with publisher royalties.
 
 No fixed daily income target is approved until the owner's existing KDP reports are inspected and the actual royalty economics are known.
 
 ## 30-day execution plan
 
-### Days 1–3: existing account and catalogue audit
-- Owner opens KDP Bookshelf and provides only non-sensitive information: author/publisher display name, title links, formats, marketplaces and 90-day/lifetime report totals.
-- Review existing title metadata, cover/interior quality, categories, keywords, book descriptions and rights.
-- Confirm Author Central availability and author-page consistency.
-- Do not change successful live listings until the baseline has been recorded.
+### Days 1–3: foundation and account baseline
+- Confirm what the one historical sale relates to, using a public book link or redacted screenshot if available.
+- Audit public listings and visible title metadata.
+- Owner may share aggregate report totals; no credentials, tax IDs or banking information.
+- Do not change any live listing until a baseline is recorded.
 
 ### Days 4–7: market validation
-- Compare 20–30 Amazon UK page-one products across the shortlisted niches.
-- Mine public one-, two- and three-star review themes for unmet needs, not to copy content.
+- Compare 20–30 Amazon UK page-one products across shortlisted niches.
+- Review public one-, two- and three-star feedback for unmet needs, not to copy content.
 - Identify 3–5 specific buyer phrases per candidate.
 - Estimate royalties using exact KDP print specs.
 - Choose one first title based on evidence, not personal preference alone.
@@ -161,10 +160,10 @@ No fixed daily income target is approved until the owner's existing KDP reports 
 - Record AI-generated/AI-assisted components for correct KDP disclosure.
 
 ### Days 19–23: proof and listing
-- Upload as draft; run KDP Print Previewer.
-- Order a physical proof if appropriate and affordable.
-- Finalise accurate title, subtitle, description, seven keyword phrases, categories, age range if applicable, and pricing.
-- Calculate royalties for Amazon.co.uk, Amazon.ie and Amazon.com.
+- Prepare a KDP draft; run KDP Print Previewer.
+- Order a physical proof if appropriate and affordable, only with owner approval.
+- Finalise accurate title, subtitle, description, keyword phrases, categories, age range if applicable, and pricing.
+- Calculate royalties for relevant marketplaces.
 - Owner approves final content, price and publication.
 
 ### Days 24–30: launch and measurement
@@ -175,4 +174,4 @@ No fixed daily income target is approved until the owner's existing KDP reports 
 
 ## Next action
 
-The immediate bottleneck is the private KDP catalogue and royalty baseline. Do not ask for passwords or sensitive identity/tax/banking details. The owner can share public Amazon book links and aggregate KDP report figures, or screenshots with personal details redacted.
+The immediate bottleneck is the first product and market validation, not the private account. Begin with a fresh, evidence-recorded Amazon UK competitor scan for the Irish heritage / place-based colouring and discovery concept. Keep the concept provisional until the evidence supports it. The owner can optionally share the existing KDP book's public link or redacted details to avoid overlooking the one existing title.
