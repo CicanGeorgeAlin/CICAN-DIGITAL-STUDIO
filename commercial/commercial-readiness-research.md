@@ -15,6 +15,13 @@ A small live-market sample found:
 
 These are individual listings observed during research, not a statistically representative market average. Listing prices can change, discounts may be temporary, and contents differ substantially.
 
+Observed examples:
+- https://www.etsy.com/listing/1401760905/business-planner-printable-bundle-small
+- https://www.etsy.com/sg-en/listing/1857642513/small-business-planner-for-solopreneurs
+- https://www.etsy.com/ie/listing/1892694833/business-planner-template-entrepreneur
+- https://www.etsy.com/ie/listing/1560426901/printable-startup-business-plan-template
+- https://jotwren.com/products/small-business-startup-business-plan-workbook
+
 **Working price recommendation for a first test: €6.99.** This is a hypothesis, not a final published price. The workbook is shorter and less feature-rich than many competing planner bundles, so it should not be priced as a comprehensive toolkit. Do not show a crossed-out reference price or claim a discount without a genuine prior price and a real promotion.
 
 ## 2. Storefront comparison
