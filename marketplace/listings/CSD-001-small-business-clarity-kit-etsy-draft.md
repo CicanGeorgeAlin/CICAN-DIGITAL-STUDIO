@@ -12,7 +12,7 @@ Small Business Clarity Workbook, 12 Page Startup Planning PDF, A4 and US Letter 
 
 ## Price hypothesis
 
-**Initial test price: EUR 6.99.** This is a hypothesis, not a proven optimal price. Etsy search results show heavy competition, including many discounted planner PDFs below USD 5 and some more specialised workbooks at higher prices. The kit should be positioned around its focused evidence-first sequence, not as a giant all-in-one planner. Review actual conversion and net proceeds before changing the price.
+**Working price hypothesis: EUR 5.99 introductory / EUR 6.99 standard.** Neither price is validated. The marketplace scan found many generic planner PDFs discounted around US$1–5, while specialised workbooks and narrowly targeted toolkits appear at higher prices. Do not compete as a generic planner; position the product around its concise evidence-first sequence. Recheck prices and calculate net proceeds before listing.
 
 ## Short description
 
