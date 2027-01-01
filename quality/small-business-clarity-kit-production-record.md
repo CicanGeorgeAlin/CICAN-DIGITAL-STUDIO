@@ -37,3 +37,15 @@ A pre-release ZIP package containing the three PDFs and the JSON asset manifest 
 
 ## Release gate
 The two PDF files are production review candidates, not yet approved for commercial release. Do not list or describe this as a finished commercial product until physical print checks, final proofreading, licence review and every applicable item in `quality/product-quality-checklist.md` are complete.
+
+
+## Stage 8 — regenerated review-file verification (1 January 2027)
+The latest locally downloaded review files were checked again after the successful automated export. This section supersedes the earlier file-size figures in Stage 7 for these regenerated files.
+
+| File | Bytes | Pages | Page size |
+|---|---:|---:|---|
+| CICAN-Small-Business-Clarity-Kit-A4.pdf | 140,873 | 12 | A4 (594.96 × 841.92 pt) |
+| CICAN-Small-Business-Clarity-Kit-US-Letter.pdf | 140,621 | 12 | US Letter (612 × 792 pt) |
+| CICAN-Small-Business-Clarity-Kit-Read-Me.pdf | 28,762 | 1 | A4 (595.92 × 842.88 pt) |
+
+All three PDFs opened successfully and text extraction returned content from every page. The A4 and US Letter editions have the same 12-page section sequence and substantive worksheet prompts, with expected line-wrap differences. This is a structural/text-presence check, not a substitute for a complete human copy-edit or a physical print test. No physical printing was performed in this stage. Mobile-device print output remains untested. The commercial release gate remains closed.
