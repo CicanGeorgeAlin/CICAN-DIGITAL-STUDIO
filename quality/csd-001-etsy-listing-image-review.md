@@ -40,3 +40,27 @@ Each image is 2000 × 1500 pixels, RGB, JPG. A contact sheet is included in the 
 ## Release status
 
 These are listing-image review drafts, not published assets. The product remains pre-release; the ZIP review package is not the final customer delivery package.
+
+## Thumbnail-scale review
+
+A 300 × 225 px contact sheet was generated to approximate a small marketplace thumbnail view and inspected on 1 January 2027.
+
+Findings:
+- Image 01: headline remains clear; the actual workbook cover is visible, although its small internal cover text is not intended to be read at thumbnail scale.
+- Image 02: the three file types remain distinguishable, but detailed labels and page-count text become small. Treat it as a secondary detail image, not the lead image.
+- Images 03 and 04: the two-page previews and large headlines remain visually clear; worksheet body text is naturally too small to read at thumbnail scale.
+- Image 05: the overall planning-sequence graphic is clear, but individual section labels are small. It is an overview, not a readable contents page at thumbnail scale.
+- Image 06: A4 and US Letter distinction remains clear; exact dimension text is secondary.
+- Image 07: the download/print steps and scope panel remain visually distinct, but detailed disclaimer text is not reliably readable at thumbnail scale.
+
+Decision:
+- Keep image 01 as the lead candidate because its main promise and workbook identity are most prominent.
+- Keep images 02, 05 and 07 as supporting information images; buyers should be able to inspect them at full size.
+- Do not rely on any small text in a thumbnail as the only disclosure of file format, editability or professional-advice limitations. Keep those facts in the listing description as well.
+- No further layout edits were made in this thumbnail-review pass.
+
+## Remaining checks
+- Physical A4 and US Letter print tests.
+- Final workbook proofreading and licence review.
+- Full listing metadata and Etsy seller onboarding checks.
+- Owner approval before publication.
