@@ -2,7 +2,7 @@
 
 **Product:** The Small Business Clarity Kit  
 **Brand:** CICAN DIGITAL STUDIO  
-**Status:** Production brief only. Do not present mockups as completed files or publish before the PDF package is rebuilt, checked and approved.
+**Status:** Seven review-image drafts generated from verified review PDFs. See `quality/csd-001-etsy-listing-image-review.md`. Do not publish before full-size/thumbnail review, physical print checks, final proofreading, licence review and owner approval.
 
 ## Etsy image constraints checked 1 January 2027
 
@@ -57,13 +57,13 @@ Use the actual workbook design language: warm off-white paper, deep forest/charc
 
 ## Asset production checklist
 
-- [ ] Obtain or regenerate final A4 and US Letter PDFs and read-me.
-- [ ] Compare filenames, page counts, dimensions and checksums to the generated manifest.
-- [ ] Render pages from the final PDFs, not from an unverified HTML preview.
+- [x] Generate A4 and US Letter PDFs and one-page read-me in the verified review build.
+- [x] Verify PDF filenames, page counts, page sizes and checksums in the review manifest.
+- [x] Render the listing previews from the verified review PDFs.
 - [ ] Inspect each image at full size and as a small Etsy thumbnail.
 - [ ] Check all text for spelling, clipping and contrast.
-- [ ] Export seven 2000 × 1500 px JPG/PNG images in sRGB.
-- [ ] Confirm each image accurately represents the actual deliverable.
+- [x] Export seven 2000 × 1500 px RGB JPG images.
+- [x] Complete contact-sheet and selected full-size visual review; see the QA record.
 - [ ] Owner review and approval before upload.
 
 ## Source notes
