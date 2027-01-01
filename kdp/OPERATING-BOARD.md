@@ -22,8 +22,8 @@ Do not turn estimates, bestseller ranks, reviews or competitor claims into CICAN
 |---|---|---|
 | 1. Foundation | Brand, repository, channel, permissions and baseline defined | Complete (operating documents committed) |
 | 2. Market validation | Dated competitor sample, search phrases, review-gap analysis, print economics | In progress (competitor scan, print scenarios and buyer-persona assessment committed; live Amazon review mining pending) |
-| 3. Product selection | Scored concept with clear buyer and differentiator | Not started |
-| 4. Editorial / design production | Original manuscript/art, rights log, complete page plan | Not started |
+| 3. Product selection | Scored concept with clear buyer and differentiator | Not started (buyer hypothesis only) |
+| 4. Editorial / design production | Original manuscript/art, rights log, complete page plan | Concept prototype only; production not started |
 | 5. Production QA | Print-ready interior and cover, checks and proof review | Not started |
 | 6. Listing preparation | Accurate metadata, keywords, categories, price model | Not started |
 | 7. Owner approval | Explicit approval of final files, spend and publication | Not started |
@@ -77,7 +77,7 @@ For every competitor, record:
 | New-title sales | 0 | No new title approved |
 | Live KDP titles audited | 0 | Private Bookshelf not inspected |
 | Candidate niches desk-researched | 3 | Preliminary comparison; live buyer review evidence incomplete |
-| New titles in production | 0 | None selected |
+| New titles in production | 0 | No concept approved; internal art prototype only |
 | New titles published | 0 | None |
 | Verified royalties | Not available | KDP report not inspected |
 | Advertising spend | €0 authorised | No spend authorised |
@@ -95,4 +95,4 @@ For every competitor, record:
 
 ## Next milestone
 
-Complete a manual Amazon UK / Ireland search-result and buyer-review audit, test the primary buyer hypothesis with sample pages, and score the micro-heritage concept against at least two alternatives. Buyer analysis is documented in `research/2027-01-01-buyer-persona-validation.md`.
+Validate the concept using original field photographs and real buyer feedback; complete manual Amazon listing/review research and compare at least two alternative concepts. Prototype 01 is internal AI concept art only and is not approved for publication.
