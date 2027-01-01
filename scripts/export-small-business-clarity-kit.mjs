@@ -74,7 +74,7 @@ await page.pdf({
 });
 const readmePath = join(out, "CICAN-Small-Business-Clarity-Kit-Read-Me.pdf");
 const readmeInfo = execFileSync("pdfinfo", [readmePath], { encoding: "utf8" });
-const readmePages = Number(readmeInfo.match(/^Pages:\\s+(\\d+)/m)?.[1] ?? 0);
+const readmePages = Number(readmeInfo.match(/^Pages:\s+(\d+)/m)?.[1] ?? 0);
 if (readmePages !== 1) throw new Error(`Read-me: expected 1 page, got ${readmePages}`);
 const readmeBytes = await readFile(readmePath);
 files.push({
