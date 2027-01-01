@@ -28,10 +28,10 @@ These are catalogue categories, not claims that products are already available. 
 - Product preview page now describes the actual generated PDF package; product remains unavailable for purchase.
 - No seller account, payment gateway or checkout is connected.
 - Studio introduction and quality principles.
-- Contact links.
+- Founder profile links; an unverified contact email has been removed until a seller-controlled support address is confirmed.
 - A4 and US Letter PDFs and a one-page read-me PDF have been generated and structurally checked (12 pages each; A4 and Letter page dimensions verified). Physical printer tests and final proofing remain pending.
 - No checkout, payment processing, customer accounts or digital delivery are implemented yet.
-- The displayed contact email must be verified as controlled by CICAN before public customer use.
+- The homepage no longer displays the unverified `hello@cican.digital` address; a verified seller-controlled support contact is still required before public sales.
 - No customer reviews, sales figures, testimonials or product claims are fabricated.
 
 ## Technology
@@ -54,7 +54,7 @@ The intended public site is GitHub Pages:
 
 `https://cicangeorgealin.github.io/CICAN-DIGITAL-STUDIO/`
 
-Enable GitHub Pages in repository Settings → Pages → Deploy from a branch → `main` → `/ (root)`. Deployment is not considered live until the published URL is checked.
+Enable GitHub Pages in repository Settings → Pages → Deploy from a branch → `main` → `/ (root)`. GitHub repository metadata currently reports `has_pages: false` (checked 1 January 2027). A deployment checklist is saved at `deployment/github-pages-checklist.md`. The owner must enable Pages on `main` / root; deployment is not considered live until the published URL and assets are checked.
 
 ## Commercial and editorial standards
 
