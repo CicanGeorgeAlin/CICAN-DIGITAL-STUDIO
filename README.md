@@ -22,9 +22,13 @@ These are catalogue categories, not claims that products are already available. 
 - Responsive single-page studio website.
 - Accessible mobile navigation and skip link.
 - Four catalogue collection areas.
+- First product draft: a 12-page Small Business Clarity Kit workbook with A4 and US Letter print controls.
+- Product preview linked from the Business Resources collection; production record and release gates documented under `quality/`.
 - Studio introduction and quality principles.
 - Contact links.
+- A4 and US Letter PDF exports and visual page-by-page checks are still pending.
 - No checkout, payment processing, customer accounts or digital delivery are implemented yet.
+- The displayed contact email must be verified as controlled by CICAN before public customer use.
 - No customer reviews, sales figures, testimonials or product claims are fabricated.
 
 ## Technology
@@ -62,10 +66,10 @@ Enable GitHub Pages in repository Settings → Pages → Deploy from a branch �
 
 1. Foundation and brand website.
 2. Product specification and production workflow.
-3. First original collection and quality-control checklist.
-4. Storefront and fulfilment platform selection.
-5. Payment, delivery and customer-support testing.
-6. Search visibility, launch and measured iteration.
+3. Complete the first workbook, export both paper sizes and pass page-by-page quality checks.
+4. Select a storefront and fulfilment platform after fee and terms research.
+5. Test payment, delivery and customer support before launch.
+6. Improve search visibility and iterate using real customer feedback.
 
 ## Founder
 
